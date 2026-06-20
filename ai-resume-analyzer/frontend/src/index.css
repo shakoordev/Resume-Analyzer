@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
+
+/* Explicit palette so text never disappears on black (some screens + Tailwind v4 look too dark). */
+:root {
+  --readable-fg: #e8eaef;
+  --readable-muted: #c8cdd6;
+  --readable-subtle: #aeb4bf;
+  --readable-accent: #7ee8d8;
+  --readable-accent-strong: #5eead4;
+  --surface-page: #18181f;
+  --surface-panel: #2f3344;
+  --surface-inset: #252936;
+  --surface-border: rgba(255, 255, 255, 0.18);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    color: var(--readable-fg);
+  }
+}
+
+.app-surface {
+  background-color: var(--surface-page);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  color: var(--readable-fg);
+}
+
+.glass-panel {
+  background-color: var(--surface-panel);
+  border: 1px solid var(--surface-border);
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  color: var(--readable-fg);
+}
+
+.text-gradient {
+  color: #ffffff;
+}
+
+/* Default readable copy inside main when utilities fail to contrast */
+main {
+  color: var(--readable-fg);
+}

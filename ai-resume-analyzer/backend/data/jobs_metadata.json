@@ -1,0 +1,39 @@
+{
+  "0": {
+    "job_id": "job_1",
+    "title": "Backend Python Developer",
+    "company": "Tech Innovators",
+    "description": "We are looking for a strong Python Backend Developer with experience in FastAPI, Docker, and MongoDB. Strong communication skills and ability to build scalable microservices.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "MongoDB",
+      "Docker"
+    ]
+  },
+  "1": {
+    "job_id": "job_2",
+    "title": "Frontend React Engineer",
+    "company": "Creative UI Studio",
+    "description": "Seeking an experienced React developer proficient in modern JavaScript, Tailwind CSS, and UX design principles. Must understand Redux and state management.",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Redux"
+    ]
+  },
+  "2": {
+    "job_id": "job_3",
+    "title": "Machine Learning Engineer",
+    "company": "Data Insights Corp",
+    "description": "Join our AI team to build predictive models. Requires deep knowledge of PyTorch, Scikit-learn, and NLP architectures like Transformers. Ability to deploy models using Docker and FastAPI is a plus.",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "NLP",
+      "Transformers"
+    ]
+  }
+}

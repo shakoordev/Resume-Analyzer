@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+motor
+pydantic
+pydantic-settings
+google-genai
+sentence-transformers
+faiss-cpu
+python-dotenv
+python-multipart
+PyMuPDF
+passlib[bcrypt]
+PyJWT
+python-docx
+aiofiles
